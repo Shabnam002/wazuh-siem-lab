@@ -44,11 +44,11 @@ Enabled real-time FIM by modifying `ossec.conf`:
 
 ## Screenshots
 ### Dashboard Overview
--[Overview](Screenshot_2026-07-21_13_10_15.png)
+![Overview](Screenshot_2026-07-21_13_10_15.png)
 ### SSH Brute-Force Detection — Threat Hunting
--[Threat Hunting](Screenshot_2026-07-21_14_01_16.png)
+![Threat Hunting](Screenshot_2026-07-21_14_01_16.png)
 ### File Integrity Monitoring — Detected Change
--[FIM Alert](Screenshot_2026-07-21_14_01_39.png)
+![FIM Alert](Screenshot_2026-07-21_14_01_39.png)
 
 ## Author
 
